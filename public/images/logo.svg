@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 44" fill="none">
+  <text x="2" y="33" font-family="Inter, Instrument Sans, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="-1">
+    <tspan fill="#059669">renew</tspan><tspan fill="#0F172A">sh</tspan>
+  </text>
+  <g transform="translate(143, 12)">
+    <circle cx="11" cy="11" r="9.2" stroke="#059669" stroke-width="3.2"/>
+    <circle cx="8.3" cy="9.2" r="1.3" fill="#059669"/>
+    <circle cx="13.7" cy="9.2" r="1.3" fill="#059669"/>
+    <path d="M7.6 13.2C8.6 14.7 9.7 15.3 11 15.3C12.3 15.3 13.4 14.7 14.4 13.2" stroke="#059669" stroke-width="2.3" stroke-linecap="round"/>
+  </g>
+  <text x="167" y="33" font-family="Inter, Instrument Sans, ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="-1" fill="#0F172A">p</text>
+</svg>
